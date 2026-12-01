@@ -1,6 +1,8 @@
-Milestone #1
+Milestone #2
 
 My submission for Computer Science 349, working alone.
+
+App is fully functional now, JavaScript has been implemented and tested.
 
 # My Information
 
