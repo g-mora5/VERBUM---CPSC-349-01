@@ -6,7 +6,7 @@
   <title>Progress — Verbum</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="progress">
 
   <header>
     <div class="container">
@@ -28,29 +28,22 @@
     <p class="muted">Keep the streak going!</p>
 
     <div class="grid">
-      <div class="box stat">9<small>Day streak</small></div>
-      <div class="box stat">412<small>Cards reviewed</small></div>
-      <div class="box stat">82%<small>Accuracy</small></div>
+      <div class="box stat"><span id="streak">0</span><small>Day streak</small></div>
+      <div class="box stat"><span id="reviewed">0</span><small>Cards reviewed</small></div>
+      <div class="box stat"><span id="accuracy">—</span><small>Accuracy</small></div>
+    </div>
+
+    <h2>Today's goal</h2>
+    <div class="box">
+      <p id="goal-text"></p>
+      <div class="bar"><span id="goal-bar" style="width: 0%;"></span></div>
     </div>
 
     <h2>Mastery by set</h2>
-    <div class="box">
-      <p>Cell Structures — 65%</p>
-      <div class="bar"><span style="width: 65%;"></span></div>
-      <p>Data Structures — 40%</p>
-      <div class="bar"><span style="width: 40%;"></span></div>
-      <p>Spanish Verbs — 78%</p>
-      <div class="bar"><span style="width: 78%;"></span></div>
-      <p>Ancient Rome — 22%</p>
-      <div class="bar"><span style="width: 22%;"></span></div>
-    </div>
+    <div class="box" id="mastery"></div>
 
     <h2>Upcoming reviews</h2>
-    <div class="box">
-      <p>Today: 24 cards</p>
-      <p>Tomorrow: 17 cards</p>
-      <p>In 3 days: 11 cards</p>
-    </div>
+    <div class="box" id="upcoming"></div>
 
   </main>
 
@@ -58,5 +51,6 @@
     <p>Verbum</p>
   </footer>
 
+  <script src="app.js"></script>
 </body>
 </html>

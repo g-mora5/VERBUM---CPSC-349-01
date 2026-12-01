@@ -1,5 +1,3 @@
-/* Verbum — simple stylesheet */
-
 :root {
   --crimson: #7A1E2C;
   --dark: #5a1520;
@@ -49,7 +47,6 @@ footer { background: var(--dark); color: #fff; text-align: center; padding: 16px
 .btn-outline { background: transparent; color: var(--crimson); }
 .btn-outline:hover { color: #fff; }
 
-/* Layout pieces */
 .hero { background: var(--crimson); color: #fff; text-align: center; padding: 40px 20px; border-radius: 12px; }
 .hero h1 { color: #fff; font-size: 2.6rem; }
 .hero .btn { background: var(--sand); color: var(--dark); border-color: var(--sand); margin: 6px; }
@@ -60,18 +57,15 @@ footer { background: var(--dark); color: #fff; text-align: center; padding: 16px
 .stat { text-align: center; font-size: 2rem; font-weight: bold; color: var(--crimson); }
 .stat small { display: block; font-size: 0.9rem; font-weight: normal; color: #6e5a52; }
 
-/* Set cards: crimson with white text */
 .card { background: var(--crimson); color: #fff; border-radius: 12px; padding: 18px; }
 .card h3 { margin-bottom: 4px; }
 .card .btn { background: var(--sand); color: var(--dark); border-color: var(--sand); margin-top: 10px; padding: 4px 14px; }
 
-/* Progress bar */
 .bar { background: #f3e3cb; border: 1px solid #d4b88f; border-radius: 10px; height: 12px; margin: 6px 0 14px; }
 .bar span { display: block; height: 100%; background: var(--crimson); border-radius: 10px; }
 .card .bar { background: rgba(0, 0, 0, 0.25); border: none; }
 .card .bar span { background: var(--sand); }
 
-/* Forms */
 label { display: block; font-weight: bold; margin: 12px 0 4px; }
 input[type="text"], input[type="number"], input[type="search"], select, textarea {
   width: 100%;
@@ -82,14 +76,14 @@ input[type="text"], input[type="number"], input[type="search"], select, textarea
   border-radius: 6px;
 }
 .check { font-weight: normal; margin: 8px 0; }
-.row { display: flex; gap: 12px; }
+.row { display: flex; gap: 12px; align-items: flex-end; }
+.msg { margin-top: 12px; font-weight: bold; color: var(--crimson); }
+[hidden] { display: none !important; }
 
-/* Table */
 table { width: 100%; border-collapse: collapse; background: var(--cream); }
 th { background: var(--crimson); color: #fff; text-align: left; padding: 8px; }
 td { padding: 8px; border-bottom: 1px solid #d4b88f; }
 
-/* Study flip card: click it to show the answer */
 #flip { display: none; }
 .flipcard {
   display: block;
@@ -102,11 +96,11 @@ td { padding: 8px; border-bottom: 1px solid #d4b88f; }
   margin: 16px 0;
   cursor: pointer;
 }
-.back { display: none; }
+.flipcard .back { display: none; }
 #flip:checked + .flipcard .front { display: none; }
 #flip:checked + .flipcard .back { display: block; }
 .ratings { display: flex; gap: 10px; flex-wrap: wrap; }
 
 @media (max-width: 600px) {
-  .row { flex-direction: column; }
+  .row { flex-direction: column; align-items: stretch; }
 }

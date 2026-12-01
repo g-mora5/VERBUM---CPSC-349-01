@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Study — Verbum</title>
+  <title>Study - Verbum</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="study">
 
   <header>
     <div class="container">
@@ -24,26 +24,39 @@
 
   <main class="container">
 
-    <h1>Cell Structures</h1>
-    <p class="muted">Card 3 of 8</p>
-    <div class="bar"><span style="width: 37%;"></span></div>
+    <h1 id="title">Study</h1>
 
-    <!-- Click on the card to flip it -->
-    <input type="checkbox" id="flip">
-    <label for="flip" class="flipcard">
-      <span class="front">Ribosome</span>
-      <span class="back">Builds proteins from amino acids.</span>
-    </label>
-    <p class="muted" style="text-align:center;">Click the card to flip it, then rate how well you knew it.</p>
+    <div id="empty" hidden></div>
 
-    <div class="ratings">
-      <button type="button" class="btn btn-outline">Again</button>
-      <button type="button" class="btn btn-outline">Hard</button>
-      <button type="button" class="btn btn-outline">Good</button>
-      <button type="button" class="btn btn-outline">Easy</button>
+    <div id="session">
+      <p class="muted"><span id="count"></span> <span id="timer"></span></p>
+      <div class="bar"><span id="bar" style="width: 0%;"></span></div>
+
+      <input type="checkbox" id="flip">
+      <label for="flip" class="flipcard">
+        <span class="front" id="front"></span>
+        <span class="back" id="back"></span>
+      </label>
+      <p class="muted" style="text-align:center;">Click the card to flip it, then rate how well you knew it.</p>
+
+      <div class="ratings">
+        <button type="button" class="btn btn-outline" data-rating="again">Again</button>
+        <button type="button" class="btn btn-outline" data-rating="hard">Hard</button>
+        <button type="button" class="btn btn-outline" data-rating="good">Good</button>
+        <button type="button" class="btn btn-outline" data-rating="easy">Easy</button>
+      </div>
+
+      <p style="margin-top:20px;"><a href="library.html">End session</a></p>
     </div>
 
-    <p style="margin-top:20px;"><a href="library.html">End session</a></p>
+    <div id="done" hidden>
+      <h2>Session complete!</h2>
+      <p id="summary"></p>
+      <p>
+        <a href="library.html" class="btn">My Sets</a>
+        <a href="progress.html" class="btn btn-outline">See progress</a>
+      </p>
+    </div>
 
   </main>
 
@@ -51,5 +64,6 @@
     <p>Verbum</p>
   </footer>
 
+  <script src="app.js"></script>
 </body>
 </html>
